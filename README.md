@@ -1,13 +1,22 @@
 # Taylor Rongaus-Pettit
-Repository for my personal website.
 
-Code last modified: 9/7/17
+A lightweight, single-page personal website built with HTML and CSS.
 
-Resume last modified: 8/29/17
+## Preview locally
 
+There is no build step. From the repository directory, run:
 
-## Copyright and License
+```sh
+python3 -m http.server 8000
+```
 
-[Creative](http://startbootstrap.com/template-overviews/creative/) is a one page creative theme for [Bootstrap](http://getbootstrap.com/) created by [Start Bootstrap](http://startbootstrap.com/).
+Then open <http://localhost:8000>.
 
-Copyright 2013-2017 Blackrock Digital LLC. Code released under the [MIT](https://github.com/BlackrockDigital/startbootstrap-creative/blob/gh-pages/LICENSE) license.
+## Main site files
+
+- Page content: `index.html`
+- Styles: `css/site.css`
+- Hero photo: `img/taylor-headshot.jpeg`
+- Browser icon: `img/favicon.svg`
+
+The repository retains files from the original Start Bootstrap Creative theme. The current homepage does not load those legacy assets; see `LICENSE` for their license.
